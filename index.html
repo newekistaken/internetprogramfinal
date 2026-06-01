@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ağ Temelleri Final Sınavı Çalışma Portalı</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Bilgisayar Programcılığı 1. Sınıf 2. Dönem Ağ Temelleri dersinin final sınavı için hazırlanmış, zengin içerikli interaktif çalışma kağıdı, deneme sınavı ve PDF değerlendirme portalı.">
+  <meta name="keywords" content="Ağ Temelleri, Ağ Temeli, Final Sınavı, Bilgisayar Programcılığı, Çalışma Kağıdı, Deneme Sınavı, OSI Modeli, TCP, UDP, Port Numaraları, IP Adresleme">
+  <meta name="author" content="Antigravity">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div class="container">
+    <!-- Header Section -->
+    <header>
+      <span class="badge" id="badge-title">Bilgisayar Programcılığı 1. Sınıf</span>
+      <h1 id="main-heading">Ağ Temelleri Final Çalışma Portalı</h1>
+      <p id="sub-heading">Final sınavına en iyi şekilde hazırlanmanız için tasarlanmış kapsamlı ders özetleri, interaktif alıştırmalar ve değerlendirme soruları portalı.</p>
+    </header>
+
+    <!-- Tab Navigation -->
+    <nav class="tabs-nav" id="main-tabs-nav" aria-label="Portal Menüsü">
+      <button class="tab-btn active" id="tab-btn-study" data-target="study-guide-panel">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Çalışma Kağıdı (Özetler)
+      </button>
+      <button class="tab-btn" id="tab-btn-exam" data-target="practice-exam-panel">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        İnteraktif Deneme Sınavı
+      </button>
+      <button class="tab-btn" id="tab-btn-pdf" data-target="pdf-evaluation-panel">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        PDF Ölçme Değerlendirme
+      </button>
+      <button class="tab-btn" id="tab-btn-ip-study" data-target="ip-study-panel">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        IP Adresleri Çalışma Alanı
+      </button>
+    </nav>
+
+    <!-- Tab 1: Çalışma Kağıdı Panel -->
+    <main class="tab-panel active" id="study-guide-panel" aria-labelledby="tab-btn-study">
+      <div class="card">
+        <h2 class="section-title"><span class="number-badge">📖</span> Kapsamlı Çalışma Kağıtları</h2>
+        <p style="color: var(--text-muted); margin-bottom: 24px;">Hafta 7 ile 14 arasındaki tüm ders notlarının ve slaytların zengin, detaylı özetleri. Modülleri açarak önemli kavramları, komutları ve şemaları detaylıca inceleyebilirsiniz.</p>
+        
+        <div class="modules-list" id="dynamic-study-guide">
+          <!-- Dynamically populated from data.js -->
+        </div>
+      </div>
+    </main>
+
+    <!-- Tab 2: İnteraktif Deneme Sınavı Panel -->
+    <section class="tab-panel" id="practice-exam-panel" aria-labelledby="tab-btn-exam">
+      <div class="card">
+        <h2 class="section-title"><span class="number-badge">✏️</span> İnteraktif Deneme Sınavı</h2>
+        <p style="color: var(--text-muted); margin-bottom: 32px;">Kendi bilginizi test etmeniz amacıyla hazırlanan; Çoktan Seçmeli (Test), Klasik (Açıklamalı) ve Boşluk Doldurma sorularından oluşan karma sınav modülü.</p>
+        
+        <div class="exam-layout">
+          <!-- Çoktan Seçmeli Sorular (Test) -->
+          <div class="exam-section" id="mc-exam-section">
+            <h3 class="exam-sec-title">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Bölüm 1: Çoktan Seçmeli Test Soruları (15 Soru)
+            </h3>
+            <div id="pe-mc-questions-container">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+
+          <!-- Boşluk Doldurma Soruları -->
+          <div class="exam-section" id="fb-exam-section">
+            <h3 class="exam-sec-title">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Bölüm 2: Boşluk Doldurma Alıştırmaları (10 Soru)
+            </h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">Cümledeki boşluğa uygun terimi veya parametreyi yazıp "Kontrol Et" butonuna basınız. (Cevaplar küçük/büyük harfe duyarsızdır.)</p>
+            <div id="pe-fb-questions-container">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+
+          <!-- Klasik (Açıklamalı) Sorular -->
+          <div class="exam-section" id="cl-exam-section">
+            <h3 class="exam-sec-title">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Bölüm 3: Klasik / Yazılı Sınav Soruları (5 Soru)
+            </h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">Soruyu okuduktan sonra kendi cevabınızı düşünün ve doğruluğunu kontrol etmek için "Cevabı Göster/Gizle" butonuna tıklayarak model cevabı görüntüleyin.</p>
+            <div id="pe-cl-questions-container">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 3: Orijinal PDF Ölçme Değerlendirme Panel -->
+    <section class="tab-panel" id="pdf-evaluation-panel" aria-labelledby="tab-btn-pdf">
+      <div class="card">
+        <h2 class="section-title"><span class="number-badge">📋</span> Orijinal Müfredat Ölçme ve Değerlendirme Soruları</h2>
+        <p style="color: var(--text-muted); margin-bottom: 24px;">Haftalık ders modüllerinin arkasındaki <strong>38 adet orijinal şıklı değerlendirme sorusunun</strong> tamamı. Seçilen cevap yanlışsa, doğrusu anında açıklayıcı ders notuyla birlikte sorunun altında görüntülenecektir.</p>
+        
+        <!-- Score Bar -->
+        <div class="score-summary" id="pdf-score-summary">
+          <div class="score-text">
+            <h3>Ölçme Değerlendirme Durum Paneli</h3>
+            <p>Çözdüğünüz soruların anlık istatistikleri ve genel başarı oranınız.</p>
+          </div>
+          <div class="score-stats">
+            <div class="stat-box">
+              <div class="stat-val correct-val" id="pdf-correct-count">0</div>
+              <div class="stat-lbl">Doğru</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val incorrect-val" id="pdf-incorrect-count">0</div>
+              <div class="stat-lbl">Yanlış</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val percent-val" id="pdf-success-rate">0%</div>
+              <div class="stat-lbl">Başarı</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PDF Sections Nav -->
+        <nav class="pdf-nav-bar" id="pdf-modules-nav" aria-label="Değerlendirme Modülleri"></nav>
+        
+        <!-- Questions Container -->
+        <div id="pdf-questions-container">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 4: IP Adresleri Özel Çalışma Paneli -->
+    <section class="tab-panel" id="ip-study-panel" aria-labelledby="tab-btn-ip-study">
+      <div class="card">
+        <h2 class="section-title"><span class="number-badge">🌐</span> IP Adresleme ve Protokol Kılavuzu</h2>
+        <p style="color: var(--text-muted); margin-bottom: 24px;">Hafta 10 ve Hafta 11-12 müfredatındaki IPv4, IPv6, alt ağ yapılandırmaları ve ağ test komutlarının tamamını kapsayan interaktif özel çalışma alanı.</p>
+        
+        <!-- Grid of visual sheets -->
+        <div class="ip-info-grid">
+          <!-- Sheet 1: IPv4 Basics -->
+          <div class="info-sheet">
+            <h3 class="sheet-title">IPv4 Adresleme Mantığı</h3>
+            <p>IPv4 adresleri toplam <strong>32 bit</strong> uzunluğunda olup, noktalarla ayrılmış 4 adet 8 bitlik sayıdan (oktet) oluşur (örn: <code>192.168.1.1</code>). Toplam <strong>4.3 milyar</strong> (2<sup>32</sup>) benzersiz adres üretilebilir.</p>
+            <div class="octet-visualization">
+              <span class="octet net-part" title="Ağ Kısmı (Network ID)">192</span>
+              <span class="dot">.</span>
+              <span class="octet net-part" title="Ağ Kısmı (Network ID)">168</span>
+              <span class="dot">.</span>
+              <span class="octet net-part" title="Ağ Kısmı (Network ID)">1</span>
+              <span class="dot">.</span>
+              <span class="octet host-part" title="Cihaz Kısmı (Host ID)">100</span>
+            </div>
+            <div class="legend">
+              <span class="legend-item"><span class="legend-color net-color"></span> Ağ (Network ID)</span>
+              <span class="legend-item"><span class="legend-color host-color"></span> Cihaz (Host ID)</span>
+            </div>
+          </div>
+
+          <!-- Sheet 2: IPv4 Classes -->
+          <div class="info-sheet">
+            <h3 class="sheet-title">IPv4 Sınıfları ve Maskeleri</h3>
+            <div class="classes-table-wrapper">
+              <table class="classes-table">
+                <thead>
+                  <tr>
+                    <th>Sınıf</th>
+                    <th>İlk Oktet</th>
+                    <th>Varsayılan Maske</th>
+                    <th>Cihaz Sayısı (Formül)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr onclick="quickFillCalc('18.26.0.1', '255.0.0.0')" style="cursor:pointer;" title="Hesaplayıcıya aktar">
+                    <td><strong>A Sınıfı</strong></td>
+                    <td>1 - 126</td>
+                    <td>255.0.0.0 (/8)</td>
+                    <td>16,777,214 (2<sup>24</sup>-2)</td>
+                  </tr>
+                  <tr onclick="quickFillCalc('181.26.0.1', '255.255.0.0')" style="cursor:pointer;" title="Hesaplayıcıya aktar">
+                    <td><strong>B Sınıfı</strong></td>
+                    <td>128 - 191</td>
+                    <td>255.255.0.0 (/16)</td>
+                    <td>65,534 (2<sup>16</sup>-2)</td>
+                  </tr>
+                  <tr onclick="quickFillCalc('194.26.5.1', '255.255.255.0')" style="cursor:pointer;" title="Hesaplayıcıya aktar">
+                    <td><strong>C Sınıfı</strong></td>
+                    <td>192 - 223</td>
+                    <td>255.255.255.0 (/24)</td>
+                    <td>254 (2<sup>8</sup>-2)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>D Sınıfı</strong></td>
+                    <td>224 - 239</td>
+                    <td>Multicast (Grup Yayın)</td>
+                    <td>Cihazlara atanmaz</td>
+                  </tr>
+                  <tr>
+                    <td><strong>E Sınıfı</strong></td>
+                    <td>240+</td>
+                    <td>Deneysel / Ayrılmış</td>
+                    <td>Cihazlara atanmaz</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 8px;">* Tablodaki satırlara tıklayarak Alt Ağ Analizörü'ne hızlı veri aktarabilirsiniz.</p>
+          </div>
+
+          <!-- Sheet 3: Özel Ayrılmış Adresler -->
+          <div class="info-sheet">
+            <h3 class="sheet-title">Özel (Ayrılmış) IP Adresleri</h3>
+            <ul class="special-list">
+              <li>
+                <strong>Yerel Ağ (Private) IP Aralıkları:</strong> İnternete doğrudan çıkamayan, yerel ağda dağıtılan adreslerdir:
+                <div class="range-badges">
+                  <code>10.0.0.0 - 10.255.255.255</code>
+                  <code>172.16.0.0 - 172.31.255.255</code>
+                  <code>192.168.0.0 - 192.168.255.255</code>
+                </div>
+              </li>
+              <li>
+                <strong>Loopback (Localhost):</strong> <code>127.0.0.1</code> (127.0.0.0/8). Bilgisayarın kendi ağ kartını ve TCP/IP protokol yığınını test etmesi için ayrılmıştır.
+              </li>
+              <li>
+                <strong>APIPA:</strong> <code>169.254.0.0 - 169.254.255.255</code>. DHCP sunucusuna erişilemediğinde işletim sisteminin otomatik atadığı geçici IP aralığıdır.
+              </li>
+              <li>
+                <strong>Genel Kurallar:</strong> İlk oktet <code>0</code> veya <code>255</code> olamaz.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alt Ağ (Subnet) Hesaplayıcı Panel -->
+      <div class="card">
+        <h2 class="section-title"><span class="number-badge">🧮</span> İnteraktif Alt Ağ Analizörü (IPv4)</h2>
+        <p style="color: var(--text-muted); margin-bottom: 20px;">Ders notlarındaki kuralları test etmek için bir IP adresi ve Alt Ağ Maskesi girerek ağ detaylarını anlık olarak hesaplayın.</p>
+        
+        <div class="calc-form-container">
+          <div class="input-group">
+            <label for="calc-ip-input">IP Adresi:</label>
+            <input type="text" id="calc-ip-input" placeholder="Örn: 192.168.1.45" value="192.168.1.45">
+          </div>
+          <div class="input-group">
+            <label for="calc-mask-input">Alt Ağ Maskesi:</label>
+            <select id="calc-mask-input">
+              <option value="255.255.255.0" selected>255.255.255.0 (/24 - C Sınıfı Varsayılan)</option>
+              <option value="255.255.0.0">255.255.0.0 (/16 - B Sınıfı Varsayılan)</option>
+              <option value="255.0.0.0">255.0.0.0 (/8 - A Sınıfı Varsayılan)</option>
+              <option value="255.255.255.128">255.255.255.128 (/25)</option>
+              <option value="255.255.255.192">255.255.255.192 (/26)</option>
+              <option value="255.255.255.224">255.255.255.224 (/27)</option>
+              <option value="255.255.255.240">255.255.255.240 (/28)</option>
+            </select>
+          </div>
+          <button class="calc-btn" onclick="calculateSubnet()">Analiz Et</button>
+        </div>
+
+        <div id="calc-results-wrapper" class="calc-results" style="display:none;">
+          <div class="result-card">
+            <span class="result-lbl">IP Sınıfı</span>
+            <span class="result-val" id="res-class">-</span>
+          </div>
+          <div class="result-card">
+            <span class="result-lbl">Ağ Adresi (Network ID)</span>
+            <span class="result-val highlight" id="res-net-id">-</span>
+          </div>
+          <div class="result-card">
+            <span class="result-lbl">Yayın Adresi (Broadcast ID)</span>
+            <span class="result-val highlight-purple" id="res-broadcast-id">-</span>
+          </div>
+          <div class="result-card">
+            <span class="result-lbl">Kullanılabilir IP Aralığı</span>
+            <span class="result-val" id="res-host-range">-</span>
+          </div>
+          <div class="result-card">
+            <span class="result-lbl">Maksimum Cihaz Sayısı</span>
+            <span class="result-val" id="res-host-count">-</span>
+          </div>
+          <div class="result-card">
+            <span class="result-lbl">Adres Türü</span>
+            <span class="result-val" id="res-type">-</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- IPv6 Sıkıştırma Sihirbazı -->
+      <div class="card">
+        <h2 class="section-title"><span class="number-badge">⚡</span> IPv6 Kısaltma Sihirbazı</h2>
+        <p style="color: var(--text-muted); margin-bottom: 20px;">IPv6 adresleri 128 bit uzunluğunda olup, onaltılık (hex) 8 gruptan oluşur. Sıfırları kısaltma kurallarının nasıl uygulandığını görmek için tam adresi yazın.</p>
+        
+        <div class="calc-form-container">
+          <div class="input-group" style="flex-grow: 2;">
+            <label for="ipv6-input">Tam IPv6 Adresi:</label>
+            <input type="text" id="ipv6-input" placeholder="Örn: 2001:0DB8:0000:0000:0000:ff00:0042:8329" value="2001:0db8:0000:0000:0000:ff00:0042:8329">
+          </div>
+          <button class="calc-btn" onclick="compressIPv6()">Sıkıştır ve Açıkla</button>
+        </div>
+
+        <div id="ipv6-results-wrapper" class="ipv6-results" style="display:none;">
+          <div class="ipv6-result-box">
+            <div class="ipv6-res-title">Sıkıştırılmış IPv6 Adresi</div>
+            <div class="ipv6-res-value" id="res-ipv6-compressed">2001:db8::ff00:42:8329</div>
+          </div>
+          
+          <div class="ipv6-explanation-box">
+            <div class="ipv6-res-title">Sıkıştırma Aşamaları ve Kurallar</div>
+            <ul class="ipv6-rules-list">
+              <li>
+                <strong>Kural 1: Başındaki Sıfırları Silme:</strong><br>
+                Her gruptaki sol tarafta kalan sıfırlar elenir.<br>
+                <code id="ipv6-step-1">2001:db8:0:0:0:ff00:42:8329</code>
+              </li>
+              <li>
+                <strong>Kural 2: Çift İki Nokta (::) Kullanımı:</strong><br>
+                Tamamı sıfırdan oluşan ardışık bloklar tek seferlik <code>::</code> ile birleştirilir (Adreste belirsizliği önlemek için sadece en uzun dizi kısaltılır).<br>
+                <code id="ipv6-step-2">2001:db8::ff00:42:8329</code>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ağ Komutları Terminal Simülatörü -->
+      <div class="card">
+        <h2 class="section-title"><span class="number-badge">💻</span> Ağ Test ve Denetleme Komut Simülatörü</h2>
+        <p style="color: var(--text-muted); margin-bottom: 20px;">Ders notlarında (Hafta 11-12) yer alan ağ analiz komutlarının Windows terminal çıktısını simüle edin. Öğrenmek istediğiniz komut butonuna tıklayın.</p>
+        
+        <!-- Command shortcuts -->
+        <div class="terminal-shortcuts">
+          <button class="term-btn" onclick="runSimulatedCommand('ipconfig')">ipconfig</button>
+          <button class="term-btn" onclick="runSimulatedCommand('ipconfig /all')">ipconfig /all</button>
+          <button class="term-btn" onclick="runSimulatedCommand('ping 127.0.0.1')">ping 127.0.0.1</button>
+          <button class="term-btn" onclick="runSimulatedCommand('tracert www.gazi.edu.tr')">tracert www.gazi.edu.tr</button>
+          <button class="term-btn" onclick="runSimulatedCommand('nslookup www.gazi.edu.tr')">nslookup</button>
+          <button class="term-btn" onclick="runSimulatedCommand('arp -a')">arp -a</button>
+        </div>
+
+        <!-- Terminal Window -->
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <span class="terminal-dot red-dot"></span>
+            <span class="terminal-dot yellow-dot"></span>
+            <span class="terminal-dot green-dot"></span>
+            <span class="terminal-title">Windows Komut İstemi (cmd.exe)</span>
+          </div>
+          <div class="terminal-body" id="terminal-body-content">
+            <div class="terminal-line"><span class="term-prompt">Microsoft Windows [Sürüm 10.0.19045]</span></div>
+            <div class="terminal-line"><span class="term-prompt">(c) Microsoft Corporation. Tüm hakları saklıdır.</span></div>
+            <br>
+            <div class="terminal-line"><span class="term-prompt">C:\Users\Ogrenci&gt;</span><span class="terminal-cursor"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- IP Sınavı Bölümü -->
+      <div class="card" id="ip-quiz-card">
+        <div class="quiz-header-wrapper">
+          <h2 class="section-title"><span class="number-badge">🎯</span> IP Adresleme Özel Çalışma Testi</h2>
+          <div class="quiz-progress-wrapper" id="ip-quiz-progress-container" style="display:none;">
+            <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="ip-quiz-progress-fill"></div></div>
+            <span class="quiz-progress-text" id="ip-quiz-progress-text">Soru 1/10</span>
+          </div>
+        </div>
+        <p style="color: var(--text-muted); margin-bottom: 24px;" id="ip-quiz-intro-text">IP Sınıfları, Alt Ağ Maskeleri, Özel/Genel IP adresleri, IPv6 kuralları ve ağ komutları üzerine derlenmiş 10 soruluk interaktif test. Başarı oranınızı anlık takip edebilirsiniz.</p>
+
+        <!-- Quiz Intro Screen -->
+        <div id="ip-quiz-intro-screen" style="text-align: center; padding: 20px 0;">
+          <button class="start-quiz-btn" onclick="startIpQuiz()">Sınavı Başlat</button>
+        </div>
+
+        <!-- Quiz Question Screen -->
+        <div id="ip-quiz-question-screen" style="display:none;">
+          <div class="question-block" style="background:transparent; border:none; padding:0;">
+            <div class="question-text" id="ip-quiz-q-text">Soru metni yükleniyor...</div>
+            <div class="options-list" id="ip-quiz-options-container">
+              <!-- Options buttons populated dynamically -->
+            </div>
+            <div class="feedback-container" id="ip-quiz-feedback"></div>
+          </div>
+          
+          <div class="quiz-actions" style="margin-top: 24px; display: flex; justify-content: flex-end;">
+            <button class="check-blank-btn" id="ip-quiz-next-btn" style="display:none;" onclick="nextIpQuizQuestion()">Sonraki Soru &rarr;</button>
+          </div>
+        </div>
+
+        <!-- Quiz Results Screen -->
+        <div id="ip-quiz-result-screen" style="display:none; text-align: center; padding: 20px 0;">
+          <h3 style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--primary); margin-bottom: 12px;">Sınav Tamamlandı!</h3>
+          <p style="color: var(--text-muted); margin-bottom: 24px;">IP Adresleri Özel Çalışma Testi başarı istatistikleriniz.</p>
+          
+          <div class="score-stats" style="justify-content: center; margin-bottom: 32px;">
+            <div class="stat-box">
+              <div class="stat-val correct-val" id="ip-quiz-correct-count">0</div>
+              <div class="stat-lbl">Doğru</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val incorrect-val" id="ip-quiz-incorrect-count">0</div>
+              <div class="stat-lbl">Yanlış</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val percent-val" id="ip-quiz-success-rate">0%</div>
+              <div class="stat-lbl">Başarı</div>
+            </div>
+          </div>
+
+          <button class="start-quiz-btn" onclick="startIpQuiz()">Yeniden Çöz</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 Ağ Temelleri Final Sınavı Çalışma Portalı</p>
+      <p>Bilgisayar Programcılığı Bölümü 1. Sınıf öğrencileri için ders materyallerinden (Hafta 7-14) faydalanılarak hazırlanmıştır.</p>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
